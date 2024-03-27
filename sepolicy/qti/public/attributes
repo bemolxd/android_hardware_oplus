@@ -21,3 +21,5 @@ attribute hal_cryptoeng_server;
 attribute hal_dms;
 attribute hal_dms_client;
 attribute hal_dms_server;
+
+hal_attribute(lineage_oplus_als)
